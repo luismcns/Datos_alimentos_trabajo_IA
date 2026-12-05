@@ -1,0 +1,100 @@
+alimento,calorias,proteinas,grasas,carbohidratos,azucares,etiqueta
+manzana,52,0.3,0.2,14,10,sano
+pera,57,0.4,0.1,15,10,sano
+plátano,89,1.1,0.3,23,12,sano
+fresa,32,0.7,0.3,7.7,4.9,sano
+arándanos,57,0.7,0.3,14,10,sano
+naranja,47,0.9,0.1,12,9,sano
+kiwi,61,1.1,0.5,15,9,sano
+sandía,30,0.6,0.2,8,6,sano
+melón,34,0.8,0.2,8,7,sano
+piña,50,0.5,0.1,13,10,sano
+espinacas,23,2.9,0.4,3.6,0.4,sano
+brocoli,34,2.8,0.4,7,1.7,sano
+zanahoria,41,0.9,0.2,10,5,sano
+tomate,18,0.9,0.2,3.9,2.6,sano
+lechuga,15,1.4,0.2,2.9,0.8,sano
+pepino,16,0.7,0.1,3.6,1.7,sano
+calabacín,17,1.2,0.3,3.1,2.5,sano
+berenjena,25,1,0.2,6,3.5,sano
+pimiento rojo,31,1,0.3,6,4.2,sano
+judías verdes,31,1.8,0.1,7,3.3,sano
+avena,389,17,7,66,1.2,sano
+lentejas cocidas,116,9,0.4,20,1.8,sano
+garbanzos cocidos,164,9,2.6,27,4.8,sano
+alubias blancas,140,9.7,0.5,25,0.3,sano
+quinoa cocida,120,4.4,1.9,21.3,0.9,sano
+arroz integral cocido,111,2.6,0.9,23,0.4,sano
+arroz blanco cocido,130,2.7,0.3,28,0,sano
+pasta integral cocida,124,5,1.3,26,0.9,sano
+pechuga de pollo,165,31,3.6,0,0,sano
+pavo,135,29,1,0,0,sano
+ternera magra,217,26,12,0,0,sano
+salmón,208,20,13,0,0,sano
+atún en agua,116,26,1,0,0,sano
+merluza,82,18,1,0,0,sano
+bacalao,82,18,0.7,0,0,sano
+huevo cocido,155,13,11,1.1,1.1,sano
+clara de huevo,52,11,0.2,0.7,0.7,sano
+tofu,76,8,4.8,1.9,0.6,sano
+yogur natural 0%,55,10,0.4,3.5,3.5,sano
+leche desnatada,35,3.4,0.1,5,5,sano
+almendras,579,21,50,22,4.4,sano
+nueces,654,15,65,14,2.6,sano
+pistachos,562,20,45,28,8,sano
+aguacate,160,2,15,9,0.7,sano
+aceite de oliva,884,0,100,0,0,sano
+pan integral,260,12,4,43,5,sano
+garbanzos,364,19,6,61,11,sano
+sardinas,208,25,11,0,0,sano
+salmon ahumado,117,18,4,0,0,sano
+
+donut,452,4,25,51,22,no_sano
+croissant,406,8,21,45,10,no_sano
+napolitana chocolate,450,7,25,50,23,no_sano
+churros,450,3.5,22,56,2,no_sano
+patatas fritas bolsa,536,7,35,53,0,no_sano
+palomitas mantequilla,535,7,31,57,1,no_sano
+pizza pepperoni,300,12,13,34,3,no_sano
+pizza 4 quesos,330,14,16,32,3,no_sano
+hamburguesa fastfood,295,17,14,24,5,no_sano
+hotdog,290,11,21,24,3,no_sano
+bacon,541,37,42,1.4,1.4,no_sano
+salchichas,300,12,25,3,1,no_sano
+pepperoni,494,23,44,2,0,no_sano
+nuggets pollo,296,15,20,18,0,no_sano
+fingers de queso,326,14,22,18,3,no_sano
+croquetas,255,8,17,19,1,no_sano
+fritos maíz,537,6.3,31,57,1,no_sano
+ketchup,112,1,0.2,26,23,no_sano
+mayonesa,680,1,75,1,1,no_sano
+salsa barbacoa,175,1,0.3,41,34,no_sano
+helado vainilla,207,3.5,11,24,21,no_sano
+helado chocolate,216,4,11,28,24,no_sano
+batido chocolate,180,3.8,3.8,30,28,no_sano
+tarta queso,321,6,22,24,20,no_sano
+tarta chocolate,450,4.9,26,53,39,no_sano
+galletas maria,440,6.7,12,72,20,no_sano
+oreo,480,5,21,72,40,no_sano
+donettes,416,5,22,52,28,no_sano
+bizcocho industrial,425,5,20,58,33,no_sano
+cereales azucarados,389,5,2,88,35,no_sano
+chocolate con leche,535,8,30,59,52,no_sano
+chocolate blanco,539,6,32,59,48,no_sano
+nutella,539,6,30,57,56,no_sano
+gominolas,343,6.9,0.2,79,45,no_sano
+refresco cola,42,0,0,11,11,no_sano
+energética,45,0,0,11,11,no_sano
+té frío azucarado,90,0,0,22,22,no_sano
+zumo industrial,45,0.5,0.1,10,10,no_sano
+café latte azucarado,120,6,3,18,18,no_sano
+croissant chocolate,448,8,25,50,23,no_sano
+empanada carne,320,8,18,30,3,no_sano
+patatas deluxe,330,3,14,45,0,no_sano
+aros cebolla,335,3,18,41,3,no_sano
+sandwich mixto industrial,280,12,15,22,4,no_sano
+tortitas sirope,310,6,8,55,25,no_sano
+bollos rellenos crema,410,6,20,56,30,no_sano
+barrita chocolate,494,7,25,58,48,no_sano
+canelones preparados,227,9,9,24,3,no_sano
+mac and cheese,350,10,19,33,4,no_sano
